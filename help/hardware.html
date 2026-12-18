@@ -62,68 +62,112 @@
         </ul>
       </nav>
       <article class="article">
-        <p>You do not need a ₱25,000–₱75,000 proprietary POS terminal to run SWIIP. If you already own an iPad or iPhone and a compatible thermal printer, your hardware cost is <strong>₱0</strong>.</p>
+        <p>You do not need a POS terminal bundle (₱24,900–₱39,900 plus VAT for one counter at Philippine POS companies) to run SWIIP. If you already own an iPad or iPhone and a compatible thermal printer, your hardware cost is <strong>₱0</strong>. See <a href="#compare">how this compares</a>.</p>
+        <p class="meta">Prices were checked in December 2026 on Apple Philippines, Lazada PH, and Philippine POS dealers (sources at the bottom of this page). They change with promos and stock, so check the listing before you buy.</p>
 
-        <h2 id="apple-devices">1. iPad &amp; iPhone (iPadOS or iOS 17+)</h2>
-        <p>SWIIP runs on any iPad or iPhone updated to iPadOS 17 or iOS 17 or later. Wi-Fi–only models work fine because SWIIP runs offline.</p>
+        <h2 id="what-works">What works with SWIIP</h2>
         <div class="table-scroll"><table class="compare">
-          <thead><tr><th scope="col">Tier</th><th scope="col">Affordable PH Options</th><th scope="col">Typical Price (PHP)</th><th scope="col">Best For</th></tr></thead>
+          <thead><tr><th scope="col">Hardware</th><th scope="col">Works with SWIIP</th><th scope="col">Does not work</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Budget Handheld</th><td>Pre-owned iPhone SE (2nd/3rd Gen), iPhone 11, or iPhone 12</td><td>₱7,000–₱13,000</td><td>Food stalls, kiosks, milk tea stands, bar runners</td></tr>
-            <tr><th scope="row">Best-Value Counter</th><td>Pre-owned iPad 9th Gen (64 GB) or iPad mini (5th/6th Gen)</td><td>₱10,000–₱14,000</td><td>Cafés, bakeries, boutiques, clinics, salons</td></tr>
-            <tr><th scope="row">New Counter Standard</th><td>Brand-new iPad 10th Gen / iPad (A16) + aluminum stand (~₱600)</td><td>₱19,000–₱23,000</td><td>Busy restaurants, full-day retail counters</td></tr>
+            <tr><th scope="row">Receipt printer</th><td>ESC/POS thermal printers, 58 mm or 80 mm, over <strong>Bluetooth Low Energy</strong> or <strong>Wi-Fi / Ethernet (LAN, port 9100)</strong>. Any <strong>AirPrint</strong> printer, for a PDF-style receipt.</td><td>USB-only printers. Classic Bluetooth (SPP) printers. Epson and Star printers connected over Bluetooth, because those pair with the iPad as Apple-certified (MFi) accessories, which SWIIP does not use. Connect these over Wi-Fi or Ethernet instead.</td></tr>
+            <tr><th scope="row">Barcode scanner</th><td>Scanners in <strong>keyboard (HID) mode</strong>: Bluetooth, or USB on an iPad with a USB-C port. Tap the <strong>Scan or type barcode</strong> field in Retail Checkout, then scan.</td><td>Scanners that need their own app or SDK. On a Lightning iPad or iPhone, a USB scanner needs Apple's Lightning to USB Camera Adapter. Scanning with the device camera is planned, not available yet.</td></tr>
+            <tr><th scope="row">Cash drawer</th><td>RJ11 (printer-driven) drawers plugged into the drawer (DK) port of a desktop ESC/POS printer, connected over Bluetooth LE or Wi-Fi/LAN.</td><td>Drawers opened over AirPrint. USB drawers. Drawers on pocket printers, which have no drawer port.</td></tr>
           </tbody>
         </table></div>
 
-        <h2 id="printers">2. Wireless Thermal Receipt Printers (58 mm &amp; 80 mm)</h2>
-        <p>SWIIP prints over <strong>Bluetooth Low Energy (BLE)</strong>, <strong>Wi-Fi / LAN (TCP port 9100)</strong>, and <strong>AirPrint</strong>. We mark models <strong>Verified</strong> only after physically printing receipts, logos, and cuts with SWIIP; other models below are <strong>Supported by spec</strong> via standard ESC/POS.</p>
+        <h2 id="apple-devices">1. iPad &amp; iPhone (iPadOS or iOS 17+)</h2>
+        <p>SWIIP runs on any iPad or iPhone updated to iPadOS 17 or iOS 17 or later. Wi-Fi-only models are fine: SWIIP needs the internet once to sign up, then sells offline.</p>
         <div class="table-scroll"><table class="compare">
-          <thead><tr><th scope="col">Category</th><th scope="col">Models Common in PH</th><th scope="col">Connection</th><th scope="col">Typical Price (PHP)</th><th scope="col">Status</th></tr></thead>
+          <thead><tr><th scope="col">Option</th><th scope="col">Example in the Philippines</th><th scope="col">Price (PHP)</th><th scope="col">Best For</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Budget 58 mm Desktop</th><td>Goojprt / Xiamen Jingpu <strong>JP58H</strong> (USB+BT)</td><td>Bluetooth LE (<code>49F6</code>)</td><td>₱1,000–₱1,500</td><td><strong>Verified</strong> (tested with SWIIP)</td></tr>
-            <tr><th scope="row">Portable 58 mm</th><td>Goojprt / Officom <strong>PT-210</strong> <em>(iOS / BLE variant)</em></td><td>Bluetooth LE (<code>18F0</code> / <code>FFE0</code>)</td><td>₱700–₱1,200</td><td>Supported by spec</td></tr>
-            <tr><th scope="row">Standard 80 mm Auto-Cut</th><td>Xprinter <strong>XP-N160II</strong>, <strong>XP-T80A</strong>, or <strong>XP-Q800</strong> <em>(LAN or Wi-Fi variant)</em></td><td>Wi-Fi / LAN (TCP 9100)</td><td>₱2,200–₱3,800</td><td>Supported by spec — best for kitchens &amp; busy shops</td></tr>
-            <tr><th scope="row">Heavy-Duty 80 mm</th><td>Epson <strong>TM-T82III</strong> (LAN) or <strong>TM-m30II</strong> (LAN / BLE)</td><td>LAN / BLE</td><td>₱8,500–₱16,000</td><td>Supported by spec — high-volume counters</td></tr>
-            <tr><th scope="row">Any Office Printer</th><td>Any AirPrint-compatible inkjet or laser printer</td><td>AirPrint / PDF</td><td>Use existing</td><td><strong>Verified</strong> (monochrome PDF)</td></tr>
+            <tr><th scope="row">Pre-owned iPad</th><td>iPad 9th generation, Wi-Fi, 64 GB, "Good" condition, 12-month warranty (Revibe)</td><td>₱16,300</td><td>Cafés, bakeries, clothing shops, sari-sari stores</td></tr>
+            <tr><th scope="row">New iPad</th><td>iPad (A16), 128 GB, Apple Philippines</td><td>From ₱32,990</td><td>Busy restaurants, full-day retail counters</td></tr>
+            <tr><th scope="row">iPhone you already own</th><td>Any iPhone on iOS 17 or later</td><td>₱0</td><td>Food stalls, kiosks, bar runners</td></tr>
+          </tbody>
+        </table></div>
+        <p>Apple raised iPad prices in the Philippines in June 2026; the iPad (A16) went from ₱24,990 to ₱32,990.</p>
+
+        <h2 id="printers">2. Thermal Receipt Printers (58 mm &amp; 80 mm)</h2>
+        <p>We mark a model <strong>Verified</strong> only after printing receipts, logos, and cuts with SWIIP. <strong>Should work</strong> means the model's stated connection and ESC/POS support match what SWIIP uses, but we have not tested it.</p>
+        <div class="table-scroll"><table class="compare">
+          <thead><tr><th scope="col">Model</th><th scope="col">Connection for SWIIP</th><th scope="col">Price (PHP)</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Goojprt <strong>JP58H</strong>, 58 mm desktop</th><td>Bluetooth LE</td><td>Not listed on Lazada PH when checked; sold by overseas sellers</td><td><strong>Verified</strong></td></tr>
+            <tr><th scope="row">Officom <strong>PT-210</strong>, 58 mm portable</th><td>Bluetooth 4.0, listed as iOS compatible</td><td>₱1,079 (Lazada PH)</td><td>Should work. No drawer port.</td></tr>
+            <tr><th scope="row">Xprinter <strong>XP-N160II</strong> Ethernet, 80 mm auto-cut</th><td>Ethernet (LAN, port 9100)</td><td>₱3,600–₱3,680 (Lazada PH); with an XP-340 cash drawer and scanner, ₱4,949–₱5,145</td><td>Should work. Best value for kitchens and busy counters.</td></tr>
+            <tr><th scope="row">Epson <strong>TM-T82X-II</strong>, 80 mm (USB, Serial, Ethernet)</th><td>Ethernet</td><td>₱9,500 (Netcodex, Epson dealer)</td><td>Should work over Ethernet.</td></tr>
+            <tr><th scope="row">Epson <strong>TM-m30III</strong>, 80 mm (USB, Ethernet; Wi-Fi and Bluetooth on some versions)</th><td>Ethernet or Wi-Fi only, not Bluetooth</td><td>₱14,550 (Netcodex)</td><td>Should work over Ethernet or Wi-Fi.</td></tr>
+            <tr><th scope="row">Any AirPrint inkjet or laser printer</th><td>AirPrint</td><td>Use what you have</td><td><strong>Verified</strong> (black-and-white PDF). Cannot open a cash drawer.</td></tr>
           </tbody>
         </table></div>
 
         <h2 id="avoid">What to avoid: Classic Bluetooth (SPP) printers</h2>
-        <p>Many ₱500–₱900 pocket printers sold on Shopee and Lazada use <strong>Classic Bluetooth (SPP)</strong> only. Apple iOS and iPadOS do not allow apps to print to Classic Bluetooth SPP printers—those printers only work on Android.</p>
+        <p>Many cheap pocket printers on Shopee and Lazada use <strong>Classic Bluetooth (SPP)</strong> only. iPhone and iPad apps cannot print to these; they work only on Android.</p>
         <ul>
-          <li><strong>Before buying a Bluetooth printer:</strong> Check the product title and buyer reviews for <strong>"iOS / iPad compatible"</strong> or <strong>"Bluetooth 4.0 / BLE"</strong>.</li>
-          <li><strong>Want zero Bluetooth guesswork?</strong> Buy a <strong>LAN / Ethernet or Wi-Fi ESC/POS printer</strong> (port 9100) and plug it into your shop’s Wi-Fi router. It works with every iPad and iPhone on the same local network, prints faster, and never has Bluetooth pairing quirks.</li>
-          <li><strong>Already own a printer?</strong> Open SWIIP → <strong>Settings → Printer</strong> → tap <strong>Scan for Bluetooth Printers</strong> (or enter your LAN IP) and print a free test receipt before paying for anything.</li>
+          <li><strong>Before buying a Bluetooth printer:</strong> look for "iOS" or "iPad compatible" and "Bluetooth 4.0" or "BLE" in the listing, and ask the seller if unsure.</li>
+          <li><strong>Want no Bluetooth guesswork?</strong> Buy an <strong>Ethernet or Wi-Fi ESC/POS printer</strong> (port 9100) and connect it to your shop's router. It works with every iPad and iPhone on the same network.</li>
+          <li><strong>Already own a printer?</strong> Open SWIIP → <strong>Settings → Wireless Thermal Printer</strong>, scan for Bluetooth printers or enter the printer's IP address, and print a test receipt before buying anything.</li>
         </ul>
 
         <h2 id="accessories">3. Cash Drawers, Barcode Scanners &amp; Supplies</h2>
         <div class="table-scroll"><table class="compare">
-          <thead><tr><th scope="col">Accessory</th><th scope="col">What to Buy (Shopee / Lazada PH)</th><th scope="col">Typical Price (PHP)</th><th scope="col">How It Works With SWIIP</th></tr></thead>
+          <thead><tr><th scope="col">Accessory</th><th scope="col">Examples in the Philippines</th><th scope="col">Price (PHP)</th><th scope="col">How It Works With SWIIP</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Cash Drawer</th><td>Any standard <strong>RJ11 (12V or 24V)</strong> metal cash drawer (4-bill / 5-bill)</td><td>₱1,200–₱2,200</td><td>Plugs into the RJ11 port on the back of a desktop ESC/POS printer. SWIIP opens it on new cash sales only, when <strong>Kick Cash Drawer on New Cash Sales</strong> is on in Settings → Printer. See the notes below the table.</td></tr>
-            <tr><th scope="row">Barcode Scanner</th><td>Any <strong>Bluetooth HID (keyboard-mode)</strong> 1D/2D scanner (e.g., Netum, Symcode, Eyoyo)</td><td>₱600–₱1,800</td><td>Pairs in iOS Bluetooth Settings like a wireless keyboard and types barcodes straight into Retail Checkout.</td></tr>
-            <tr><th scope="row">iPad Stand</th><td>Weighted aluminum or locking countertop stand</td><td>₱400–₱1,200</td><td>Keeps the counter tidy and angled for fast 2-tap checkout.</td></tr>
-            <tr><th scope="row">Thermal Paper</th><td>58 mm × 40 mm (for 58 mm printers) or 80 mm × 80 mm (for 80 mm printers)</td><td>₱12–₱45 / roll</td><td>Standard BPA-free thermal receipt rolls; no ink or ribbon needed.</td></tr>
+            <tr><th scope="row">Cash Drawer (RJ11)</th><td>Poseidon metal 5-bill (Lazada PH); EC-LINE CD100IIA (Thinking Tools); used units on Carousell</td><td>New ₱3,449–₱4,400; used ₱999–₱2,900</td><td>Plugs into the printer's drawer (DK) port. SWIIP opens it on new cash sales when <strong>Kick Cash Drawer on New Cash Sales</strong> is on in Settings → Wireless Thermal Printer.</td></tr>
+            <tr><th scope="row">Barcode Scanner</th><td>2D Bluetooth scanners in keyboard mode, such as NADAMOO, Eyoyo, and BONAEVER (Ubuy PH, Newegg PH)</td><td>₱3,005–₱5,695</td><td>Pair it in the iPad's Bluetooth settings like a keyboard. In Retail Checkout, tap <strong>Scan or type barcode</strong>, then scan; the scanner's Enter key adds the item.</td></tr>
+            <tr><th scope="row">Thermal Paper</th><td>57 mm rolls (box of 200) or 80 × 70 mm rolls (box of 50), Lazada PH</td><td>57 mm: ₱1,450 per 200 (about ₱7 a roll). 80 mm: ₱1,480 per 50 (about ₱30 a roll)</td><td>Use 57/58 mm paper in 58 mm printers and 80 mm paper in 80 mm printers. No ink needed.</td></tr>
+            <tr><th scope="row">iPad Stand</th><td>Countertop or locking stand</td><td>Varies</td><td>Optional; keeps the iPad at a steady angle at the counter.</td></tr>
           </tbody>
         </table></div>
 
         <h3 id="cash-drawer-notes">Before you buy a cash drawer</h3>
         <ul>
-          <li><strong>Bluetooth LE or Wi-Fi/LAN printing only.</strong> SWIIP opens the drawer by sending an ESC/POS command to the printer, which passes it to the drawer. AirPrint and PDF printing send a page, not ESC/POS commands, so the drawer does not open when you print through AirPrint.</li>
-          <li><strong>Desktop printers with an RJ11/DK port.</strong> Only desktop 58 mm and 80 mm ESC/POS printers with a drawer port (often labeled DK) on the back can open a drawer. Battery-powered pocket printers such as the PT-210 have no drawer port.</li>
-          <li><strong>Match the voltage.</strong> Drawers come in 12 V and 24 V. Buy one that matches the printer's drawer port; most desktop printers use 24 V. Check the printer's specifications or ask the seller.</li>
+          <li><strong>Bluetooth LE or Wi-Fi/LAN printing only.</strong> SWIIP opens the drawer by sending an ESC/POS command to the printer, which passes it to the drawer. AirPrint sends a page, not ESC/POS commands, so the drawer does not open when you print through AirPrint.</li>
+          <li><strong>Desktop printers with a drawer port.</strong> Only desktop ESC/POS printers with a drawer (DK, RJ11/RJ12) port can open a drawer. Pocket printers such as the PT-210 have none.</li>
+          <li><strong>Match the voltage.</strong> Drawers come in 12 V and 24 V. Most desktop printers use 24 V; check the printer's specifications or ask the seller.</li>
         </ul>
 
         <h2 id="budgets">Sample Total Hardware Budgets</h2>
         <div class="table-scroll"><table class="compare">
           <thead><tr><th scope="col">Starter Kit</th><th scope="col">Included Gear</th><th scope="col">Estimated Total</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Zero-Cost Upgrade</th><td>Your existing iPad/iPhone + existing BLE/Wi-Fi printer</td><td><strong>₱0</strong></td></tr>
-            <tr><th scope="row">Micro-Shop Starter</th><td>Pre-owned iPad 9th Gen + 58 mm BLE printer (<code>JP58H</code>) + stand + rolls</td><td><strong>~₱12,000–₱16,500</strong></td></tr>
-            <tr><th scope="row">Full Retail / Café Counter</th><td>Brand-new iPad (10th/A16) + 80 mm LAN auto-cut printer + RJ11 cash drawer + stand</td><td><strong>~₱23,000–₱29,000</strong></td></tr>
+            <tr><th scope="row">Zero-Cost Upgrade</th><td>Your iPad or iPhone + a printer you already own that works with SWIIP</td><td><strong>₱0</strong></td></tr>
+            <tr><th scope="row">Micro-Shop Starter</th><td>Pre-owned iPad 9th gen (₱16,300) + Officom PT-210 (₱1,079) + box of 57 mm paper (₱1,450)</td><td><strong>about ₱18,800</strong></td></tr>
+            <tr><th scope="row">Full Counter</th><td>New iPad (A16) (₱32,990) + Xprinter XP-N160II Ethernet bundle with cash drawer and scanner (about ₱5,145) + box of 80 mm paper (₱1,480)</td><td><strong>about ₱39,600</strong></td></tr>
           </tbody>
         </table></div>
-        <p>Prices are typical Philippine retail estimates and vary with Shopee/Lazada vouchers and local store promos. SWIIP does not sell hardware or lock you into a specific brand—you own every piece of gear outright.</p>
+        <p>SWIIP does not sell hardware or tie you to a brand. You own every piece of gear outright.</p>
+
+        <h2 id="compare">Compared with POS bundles in the Philippines</h2>
+        <p>First-year cost for one counter. The first three rows are published prices of POS systems sold in the Philippines, checked in December 2026; most exclude 12% VAT.</p>
+        <div class="table-scroll"><table class="compare">
+          <thead><tr><th scope="col">System</th><th scope="col">Hardware</th><th scope="col">Software</th><th scope="col">Year 1</th><th scope="col">Year 2</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Terminal bundle</th><td>POS terminal, receipt printer, and cash drawer</td><td>Entry plan, 12 months included; then ₱1,790/month billed annually</td><td>₱39,900</td><td>₱21,480</td></tr>
+            <tr><th scope="row">Subscription plus terminal</th><td>Android POS terminal, ₱26,786, sold separately</td><td>From ₱2,249/month</td><td>about ₱53,774</td><td>₱26,988</td></tr>
+            <tr><th scope="row">Software-only plan</th><td>Your own tablet</td><td>₱14,000 for the first 6 months, then ₱1,500/month</td><td>₱23,000</td><td>₱18,000</td></tr>
+            <tr><th scope="row">SWIIP Free, your own iPad</th><td>Your own iPad or iPhone and printer</td><td>Free</td><td>₱0</td><td>₱0</td></tr>
+            <tr><th scope="row">SWIIP Grow, new full counter</th><td>New iPad (A16), Xprinter Ethernet bundle with drawer and scanner, paper</td><td>₱3,990/year (paid plans are not on sale yet)</td><td>about ₱43,590</td><td>₱3,990</td></tr>
+          </tbody>
+        </table></div>
+        <ul>
+          <li><strong>Where SWIIP saves the most:</strong> when you already own an iPad or iPhone. Buying a new iPad makes year 1 cost about the same as a terminal bundle; the saving comes from year 2 on.</li>
+          <li><strong>What SWIIP does not do yet:</strong> some paid POS systems in the Philippines are BIR-accredited and issue sales invoices. SWIIP prints order slips that are not official receipts. If your business must issue BIR invoices from its POS, you need an accredited system for now.</li>
+          <li>Plans and prices change; check each vendor's page before you decide.</li>
+        </ul>
+
+        <h3 id="sources">Sources (checked December 2026)</h3>
+        <ul class="sources">
+          <li><a href="https://www.apple.com/ph/shop/buy-ipad/ipad">Apple Philippines: iPad</a> and <a href="https://www.gizguide.com/2026/06/apple-updated-price-lists-hike-philippines.html">GizGuide on the June 2026 price change</a></li>
+          <li><a href="https://ph.revibe.me/products/ipad-9th-generation">Revibe PH: iPad 9th gen</a></li>
+          <li><a href="https://www.lazada.com.ph/products/receipt-printer-pt-210-portable-thermal-printer-bluetooth-handheld-58mm-officom-brand-orange-blue-i1039414739.html">Lazada PH: Officom PT-210</a></li>
+          <li><a href="https://www.lazada.com.ph/products/xprinter-xp-n160ii-printer-80mm-thermal-bill-printer-bill-pos-with-ethernet-port-automatic-cutter-for-kitchen-store-restaurant-i567140839.html">Lazada PH: Xprinter XP-N160II Ethernet</a> and <a href="https://www.lazada.com.ph/products/xprinter-xp-n160ii-thermal-receipt-printer-with-free-1-roll-of-thermal-paper-i1867538755.html">bundle</a></li>
+          <li><a href="https://netcodex.ph/product/epson-tm-t82x-ii-direct-thermal-receipt-printer-250mm-s-usb-serial-ethernet-c31cl45422/">Netcodex: Epson TM-T82X-II</a> and <a href="https://netcodex.ph/product/epson-tm-m30iii-pos-thermal-receipt-printer-80mm-usb-ethernet-black-c31ck50301/">Epson TM-m30III</a></li>
+          <li><a href="https://epson.com/Support/wa00791">Epson: MFi Bluetooth printers on iOS</a></li>
+          <li><a href="https://www.lazada.com.ph/products/poseidon-cash-drawer-for-pos-and-cash-register-i2031239-s2482030.html">Lazada PH: Poseidon cash drawer</a>, <a href="https://shop.tti.com.ph/products/ec-line-cd100iia-rj-11-cash-drawer-black">Thinking Tools: EC-LINE CD100IIA</a>, <a href="https://www.carousell.ph/cash-drawer/q/">Carousell PH</a></li>
+          <li><a href="https://www.ubuy.com.ph/product/DSGW34A-nadamoo-2d-wireless-barcode-scanner-with-stand-compatible-with-bluetooth-2-4g-wireless-wired-connection-cordless-qr-code-scanner-usb-image-bar-code-re">Ubuy PH: barcode scanners</a></li>
+          <li><a href="https://www.lazada.com.ph/trending/Thermal-Printer-Paper-Top-Deals-This-Month/757737050">Lazada PH: thermal paper</a></li>
+        </ul>
 
         <div class="next-links">
           <a class="prev" href="first-steps.html"><small>Previous</small>First Steps</a>

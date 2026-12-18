@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SWIIP — Point of sale for iPad and iPhone: restaurants, bars, cafés, boutiques, and shops</title>
-  <meta name="description" content="SWIIP turns an iPad or iPhone into a point of sale shaped for your business: restaurant, bar, café, boutique, or retail. Free works offline with no account. Grow and Prime add stock, customers, and full history." />
+  <title>SWIIP — Point of sale for iPad and iPhone: restaurants, cafés, groceries, bars, and shops</title>
+  <meta name="description" content="SWIIP turns an iPad or iPhone into a point of sale shaped for your business: restaurant, café and bakery, grocery, bar, retail, or clothing shop. Free works offline after a one-time email sign-up. Grow and Prime add stock, customers, and full history." />
   <link rel="icon" href="assets/swiip-mark.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/app-icon.png" />
   <meta property="og:title" content="SWIIP — Point of sale for iPad and iPhone, made for your kind of business" />
-  <meta property="og:description" content="Pick your business type and get the tabs, colors, and tools made for it. Free works offline with no account." />
+  <meta property="og:description" content="Pick your business type and get the tabs and tools made for it. Free works offline after a one-time email sign-up." />
   <link rel="canonical" href="https://www.swiipapp.com/" />
   <meta property="og:url" content="https://www.swiipapp.com/" />
   <meta property="og:image" content="https://www.swiipapp.com/assets/screens/cafe-register.jpg" />
@@ -53,7 +53,7 @@
         <div>
           <span class="eyebrow">Point of sale for iPad and iPhone</span>
           <h1>A counter that works the way <em>your business</em> does.</h1>
-          <p class="lede">SWIIP turns an iPad or iPhone into a point of sale shaped for your shop. Pick restaurant, bar, café, boutique, or retail, and you get the tabs, colors, and tools made for it. Free works offline with no account.</p>
+          <p class="lede">SWIIP turns an iPad or iPhone into a point of sale shaped for your shop. Pick restaurant, café and bakery, grocery, bar, retail, or clothing and accessories, and you get the tabs and tools made for it. Free works offline after a one-time email sign-up.</p>
           <div class="cta-row">
             <a class="btn btn-store" href="https://apps.apple.com/app/id6846640214" aria-label="Download SWIIP POS on the App Store">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.27 1.88-3.32-1.03-1.5-2.62-1.7-3.18-1.72-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.54 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.7 2.84-.7 1.32 0 1.7.7 2.86.68 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.33-3.5zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.55 1.31-.56.65-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/></svg>
@@ -79,7 +79,7 @@
       <div class="wrap">
         <ul>
           <li><span aria-hidden="true">⌁</span>Works offline</li>
-          <li><span aria-hidden="true">✓</span>No account needed on Free Tier</li>
+          <li><span aria-hidden="true">✓</span>Sells offline on Free after sign-up</li>
           <li><span aria-hidden="true">◎</span>No ads or tracking</li>
           <li><span aria-hidden="true">▤</span>Bluetooth, Wi-Fi, and AirPrint for printing</li>
         </ul>
@@ -92,85 +92,94 @@
         <div class="section-head">
           <span class="eyebrow">Made for your type of business</span>
           <h2>Choose your business. SWIIP changes to fit it.</h2>
-          <p>Your business type sets the tabs, the colors, and the tools. You can change it later in Settings, and your items and sales are kept.</p>
+          <p>Your business type sets the tabs and the tools. You can change it later in Settings, and your items and sales are kept.</p>
         </div>
 
         <div class="tablist" role="tablist" aria-label="Business types">
           <button role="tab" id="tab-restaurant" aria-controls="panel-restaurant" aria-selected="true">Restaurant</button>
-          <button role="tab" id="tab-bar" aria-controls="panel-bar" aria-selected="false" tabindex="-1">Bar</button>
-          <button role="tab" id="tab-cafe" aria-controls="panel-cafe" aria-selected="false" tabindex="-1">Coffee Shop &amp; Bakery</button>
-          <button role="tab" id="tab-boutique" aria-controls="panel-boutique" aria-selected="false" tabindex="-1">Boutique</button>
-          <button role="tab" id="tab-retail" aria-controls="panel-retail" aria-selected="false" tabindex="-1">Retail, Grocery &amp; Pharmacy</button>
+          <button role="tab" id="tab-cafe" aria-controls="panel-cafe" aria-selected="false" tabindex="-1">Café &amp; Bakery</button>
+          <button role="tab" id="tab-grocery" aria-controls="panel-grocery" aria-selected="false" tabindex="-1">Grocery &amp; Convenience</button>
+          <button role="tab" id="tab-bar" aria-controls="panel-bar" aria-selected="false" tabindex="-1">Bar &amp; Pub</button>
+          <button role="tab" id="tab-retail" aria-controls="panel-retail" aria-selected="false" tabindex="-1">Retail</button>
+          <button role="tab" id="tab-clothing" aria-controls="panel-clothing" aria-selected="false" tabindex="-1">Clothing &amp; Accessories</button>
         </div>
 
         <div class="panel" role="tabpanel" id="panel-restaurant" aria-labelledby="tab-restaurant">
           <div>
             <h3>Restaurant</h3>
-            <p>Seat a table, start a check, send orders to the kitchen, and close out at the end of the night. Dark, warm colors that stay easy on the eyes during dinner service.</p>
-            <div class="swatches" aria-hidden="true"><i style="background:#1C1B19"></i><i style="background:#F5A524"></i><i style="background:#FF8A65"></i><i style="background:#F5F0E8"></i></div>
+            <p>Seat a table, start a check, send orders to the kitchen, and close out at the end of the night. Shown in Dark appearance.</p>
             <ul class="chips" aria-label="Tabs"><li>Tables</li><li>Order</li><li>Checks</li><li>Kitchen</li><li>Closeout</li></ul>
             <div class="split">
               <div><h4>Free</h4><ul><li>Up to 10 tables</li><li>Open checks</li><li>Printed kitchen tickets</li><li>End-of-day closeout</li></ul></div>
               <div><h4>Grow adds</h4><ul><li>Unlimited tables and sections</li><li>Seat-by-seat orders</li><li>Split and transfer checks</li><li>Live ticket board</li></ul></div>
             </div>
           </div>
-          <div class="device"><img src="assets/screens/restaurant-tables.jpg" width="1100" height="1467" loading="lazy" alt="Restaurant Tables tab in a dark theme at lunch: four tables seated with their check totals, one waiting to be cleaned." /></div>
-        </div>
-
-        <div class="panel" role="tabpanel" id="panel-bar" aria-labelledby="tab-bar" hidden>
-          <div>
-            <h3>Bar &amp; nightlife</h3>
-            <p>Open tabs by name, repeat the last round in one tap, and send drinks to the bar printer. A low-light theme built for dim rooms.</p>
-            <div class="swatches" aria-hidden="true"><i style="background:#0E0D12"></i><i style="background:#FF5A6E"></i><i style="background:#FFB547"></i><i style="background:#F3EEF7"></i></div>
-            <ul class="chips" aria-label="Tabs"><li>Tabs</li><li>Order</li><li>Floor</li><li>Bar Queue</li><li>Closeout</li></ul>
-            <div class="split">
-              <div><h4>Free</h4><ul><li>Open tabs</li><li>Repeat last round</li><li>Printed bar tickets</li><li>Closeout</li></ul></div>
-              <div><h4>Grow adds</h4><ul><li>Tab limits</li><li>Floor plan</li><li>Split and transfer tabs</li><li>Tips, comps, and shift reports</li></ul></div>
-            </div>
-          </div>
-          <div class="device"><img src="assets/screens/bar-order.jpg" width="1100" height="1467" loading="lazy" alt="Bar Order tab in a dark theme, with beer and a gin tonic in the order and a Send to Bar button." /></div>
+          <div class="device"><img src="assets/screens/restaurant-tables.jpg" width="1100" height="1467" loading="lazy" alt="Restaurant Tables tab in Dark appearance at lunch: four tables seated with their check totals, one waiting to be cleaned." /></div>
         </div>
 
         <div class="panel" role="tabpanel" id="panel-cafe" aria-labelledby="tab-cafe" hidden>
           <div>
-            <h3>Coffee shop &amp; bakery</h3>
-            <p>Ring up drinks fast, add the customer's name, and call it from the pickup queue when it's ready. Warm, light colors for daytime counters.</p>
-            <div class="swatches" aria-hidden="true"><i style="background:#F7F2E8"></i><i style="background:#4E6B50"></i><i style="background:#2F4A6D"></i><i style="background:#2B2620"></i></div>
+            <h3>Café &amp; bakery</h3>
+            <p>Ring up drinks fast, add the customer's name, and call it from the pickup queue when it's ready.</p>
             <ul class="chips" aria-label="Tabs"><li>Register</li><li>Pickup</li><li>Customers</li><li>Inventory</li><li>Reports</li></ul>
             <div class="split">
               <div><h4>Free</h4><ul><li>Fast register</li><li>Pickup queue by name</li><li>Sales and drawer reports</li><li>7 days of history</li></ul></div>
               <div><h4>Grow adds</h4><ul><li>Pre-orders with a pickup date</li><li>Customers and loyalty points</li><li>Stock tracking and alerts</li><li>Full history</li></ul></div>
             </div>
           </div>
-          <div class="device"><img src="assets/screens/cafe-register.jpg" width="1100" height="1467" loading="lazy" alt="Café Register tab in a cream and green theme, with coffee and pastries in the order." /></div>
+          <div class="device"><img src="assets/screens/cafe-register.jpg" width="1100" height="1467" loading="lazy" alt="Café Register tab in Light appearance, with coffee and pastries in the order." /></div>
         </div>
 
-        <div class="panel" role="tabpanel" id="panel-boutique" aria-labelledby="tab-boutique" hidden>
+        <div class="panel" role="tabpanel" id="panel-grocery" aria-labelledby="tab-grocery" hidden>
           <div>
-            <h3>Boutique</h3>
-            <p>Sell clothing and accessories, keep customer preferences, and hold items for pickup. Soft, refined colors that suit a styled shop.</p>
-            <div class="swatches" aria-hidden="true"><i style="background:#F8F3EE"></i><i style="background:#8E4F5A"></i><i style="background:#34495E"></i><i style="background:#2B2326"></i></div>
-            <ul class="chips" aria-label="Tabs"><li>Register</li><li>Pickup</li><li>Customers</li><li>Inventory</li><li>Reports</li></ul>
-            <div class="split">
-              <div><h4>Free</h4><ul><li>Register with photos</li><li>Pickup holds</li><li>Sales reports</li><li>7 days of history</li></ul></div>
-              <div><h4>Grow adds</h4><ul><li>Customers and preferences</li><li>Store credit and loyalty</li><li>Stock and low-stock alerts</li><li>Full history</li></ul></div>
-            </div>
-          </div>
-          <div class="device"><img src="assets/screens/boutique-register.jpg" width="1100" height="1467" loading="lazy" alt="Boutique Register tab in a light theme with clothing items in the order." /></div>
-        </div>
-
-        <div class="panel" role="tabpanel" id="panel-retail" aria-labelledby="tab-retail" hidden>
-          <div>
-            <h3>Retail, grocery &amp; pharmacy</h3>
-            <p>Scan or type barcodes, sell by weight, suspend a sale while a customer fetches one more thing, and count the drawer at closing. Clean, high-contrast colors for busy aisles.</p>
-            <div class="swatches" aria-hidden="true"><i style="background:#F2F4F7"></i><i style="background:#1F5FBF"></i><i style="background:#1E7A46"></i><i style="background:#17202B"></i></div>
+            <h3>Grocery &amp; convenience</h3>
+            <p>Scan or type barcodes, sell rice and produce by weight, suspend a sale while a customer fetches one more thing, and count the drawer at closing.</p>
             <ul class="chips" aria-label="Tabs"><li>Checkout</li><li>Returns</li><li>Catalog</li><li>Members</li><li>Drawer</li></ul>
             <div class="split">
               <div><h4>Free</h4><ul><li>Barcode entry</li><li>Sell by weight</li><li>Suspend and recall sales</li><li>Cash drawer and closeout</li></ul></div>
               <div><h4>Grow adds</h4><ul><li>Returns and exchanges</li><li>Members and store credit</li><li>Stock with bins and expiry dates</li><li>Full history</li></ul></div>
             </div>
           </div>
-          <div class="device"><img src="assets/screens/retail-checkout.jpg" width="1100" height="1467" loading="lazy" alt="Retail Checkout tab in a light blue theme with a barcode field, Weigh Item, and Suspend buttons." /></div>
+          <div class="device"><img src="assets/screens/grocery-checkout.jpg" width="1100" height="1467" loading="lazy" alt="Grocery Checkout tab in Light appearance: a barcode field, Weigh Item and Suspend buttons, and grocery items such as Argentina Corned Beef and Lucky Me! noodles with their barcodes." /></div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-bar" aria-labelledby="tab-bar" hidden>
+          <div>
+            <h3>Bar &amp; pub</h3>
+            <p>Open tabs by name, repeat the last round in one tap, and send drinks to the bar printer. Shown in Dark appearance, which suits dim rooms.</p>
+            <ul class="chips" aria-label="Tabs"><li>Tabs</li><li>Order</li><li>Floor</li><li>Bar Queue</li><li>Closeout</li></ul>
+            <div class="split">
+              <div><h4>Free</h4><ul><li>Open tabs</li><li>Repeat last round</li><li>Printed bar tickets</li><li>Closeout</li></ul></div>
+              <div><h4>Grow adds</h4><ul><li>Tab limits</li><li>Floor plan</li><li>Split and transfer tabs</li><li>Tips, comps, and shift reports</li></ul></div>
+            </div>
+          </div>
+          <div class="device"><img src="assets/screens/bar-order.jpg" width="1100" height="1467" loading="lazy" alt="Bar Order tab in Dark appearance, with San Miguel Pale Pilsen, sisig, and gin tonics in the order and a Send to Bar button." /></div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-retail" aria-labelledby="tab-retail" hidden>
+          <div>
+            <h3>Retail</h3>
+            <p>For shops that sell by barcode: the same checkout, returns, members, and drawer tools as grocery, with the counter wording for a general store.</p>
+            <ul class="chips" aria-label="Tabs"><li>Checkout</li><li>Returns</li><li>Catalog</li><li>Members</li><li>Drawer</li></ul>
+            <div class="split">
+              <div><h4>Free</h4><ul><li>Barcode entry</li><li>Suspend and recall sales</li><li>Cash drawer and closeout</li><li>7 days of history</li></ul></div>
+              <div><h4>Grow adds</h4><ul><li>Returns and exchanges</li><li>Members and store credit</li><li>Stock with bins</li><li>Full history</li></ul></div>
+            </div>
+          </div>
+          <div class="device"><img src="assets/screens/retail-drawer.jpg" width="1100" height="1467" loading="lazy" alt="Drawer and Manager tab in Light appearance: the open drawer's expected cash, cash drops and payouts, and today's sales by payment type." /></div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-clothing" aria-labelledby="tab-clothing" hidden>
+          <div>
+            <h3>Clothing &amp; accessories</h3>
+            <p>Sell clothing and accessories, keep customer preferences, and hold items for pickup.</p>
+            <ul class="chips" aria-label="Tabs"><li>Register</li><li>Pickup</li><li>Customers</li><li>Inventory</li><li>Reports</li></ul>
+            <div class="split">
+              <div><h4>Free</h4><ul><li>Register with photos</li><li>Pickup holds</li><li>Sales reports</li><li>7 days of history</li></ul></div>
+              <div><h4>Grow adds</h4><ul><li>Customers and preferences</li><li>Store credit and loyalty</li><li>Stock and low-stock alerts</li><li>Full history</li></ul></div>
+            </div>
+          </div>
+          <div class="device"><img src="assets/screens/clothing-register.jpg" width="1100" height="1467" loading="lazy" alt="Clothing shop Register tab in Light appearance with clothing items in the order." /></div>
         </div>
       </div>
     </section>
@@ -189,13 +198,13 @@
             <h3>Ring up a sale in a few taps</h3>
             <p>Find items by photo, category, or search. Add a one-off item when something isn't on the menu.</p>
             <ul class="checks">
-              <li>Dine in, take away, or delivery, with GrabFood, foodpanda, and your own delivery each at its own prices <span class="tag">Next update</span></li>
-              <li>Senior citizen, PWD, and store discounts worked out for you, with the VAT split for VAT-registered shops <span class="tag">Next update</span></li>
+              <li>Dine in, take away, or delivery, with GrabFood, foodpanda, and your own delivery each at its own prices</li>
+              <li>Senior citizen, PWD, and store discounts worked out for you, with the VAT split for VAT-registered shops</li>
               <li>Record cash, card, e-wallet (GCash, Maya, QR Ph), or bank transfer payments, with quick cash buttons, change due, and reference numbers</li>
               <li>Notes on each line, and a customer name or table on each order</li>
             </ul>
           </div>
-          <div class="feature-media"><div class="device"><img src="assets/screens/boutique-register.jpg" width="1100" height="1467" loading="lazy" alt="Register with items in a grid and the order on the right." /></div></div>
+          <div class="feature-media"><div class="device"><img src="assets/screens/clothing-register.jpg" width="1100" height="1467" loading="lazy" alt="Register with items in a grid and the order on the right." /></div></div>
         </div>
 
         <div class="feature">
@@ -251,11 +260,11 @@
             <ul class="checks">
               <li>Expected cash compared with what you counted</li>
               <li>Refund and void log with reasons</li>
-              <li>Sales by channel, and what GrabFood and foodpanda owe you <span class="tag">Next update</span></li>
+              <li>Sales by channel, and what GrabFood and foodpanda owe you</li>
               <li>7 days of history on Free, all of it on Grow</li>
             </ul>
           </div>
-          <div class="feature-media"><div class="device"><img src="assets/screens/retail-drawer.jpg" width="1100" height="1467" loading="lazy" alt="Drawer tab with the cash drawer card and today's summary: 23 sales split by cash, card, and GCash." /></div></div>
+          <div class="feature-media"><div class="device"><img src="assets/screens/retail-drawer.jpg" width="1100" height="1467" loading="lazy" alt="Drawer tab with the open drawer's expected cash and today's summary: 23 sales split by cash, card, e-wallet, and bank transfer." /></div></div>
         </div>
 
         <div class="feature">
@@ -266,11 +275,11 @@
             <ul class="checks">
               <li>Keeps selling with no internet connection</li>
               <li>Manager PIN protects voids, backups, and settings</li>
-              <li>CSV backups you save wherever you choose, with an optional password <span class="tag">Next update</span></li>
+              <li>CSV backups you save wherever you choose, with an optional password</li>
             </ul>
             <p><a href="privacy.html">Read the privacy policy</a></p>
           </div>
-          <div class="feature-media"><div class="device"><img src="assets/screens/bar-order.jpg" width="1100" height="1467" loading="lazy" alt="Bar Order tab in a dark theme with an open order." /></div></div>
+          <div class="feature-media"><div class="device"><img src="assets/screens/bar-order.jpg" width="1100" height="1467" loading="lazy" alt="Bar Order tab in Dark appearance with an open order." /></div></div>
         </div>
       </div>
     </section>
@@ -281,10 +290,10 @@
         <div class="section-head">
           <span class="eyebrow" style="background:#2E2856;color:#C9C0FF">Set up in minutes</span>
           <h2>Open the app. Start selling.</h2>
-          <p>No sign-up form, no setup call.</p>
+          <p>One email sign-up, no setup call.</p>
         </div>
         <ol class="steps">
-          <li><h3>Pick your business</h3><p>Choose restaurant, bar, café, boutique, or retail. The tabs and colors change to match.</p></li>
+          <li><h3>Pick your business</h3><p>Choose restaurant, café and bakery, grocery and convenience, bar and pub, retail, or clothing and accessories. The tabs and tools change to match. Pick Light, Dark, or System in Settings.</p></li>
           <li><h3>Add your logo</h3><p>Upload it once. It shows in the app and prints on every receipt.</p></li>
           <li><h3>Bring your items</h3><p>Import a CSV or Excel file, or take a photo of your menu. SWIIP reads the items and you check them before saving.</p></li>
         </ol>
@@ -312,7 +321,7 @@
             <div class="price">₱0</div>
             <div class="per">Free, with no time limit</div>
             <ul class="checks">
-              <li>Your business type's tabs and colors</li>
+              <li>Your business type's tabs, in Light or Dark mode</li>
               <li>Receipts with your logo</li>
               <li>Bluetooth, Wi-Fi, and AirPrint printing</li>
               <li>Up to 10 tables</li>
@@ -334,6 +343,7 @@
               <li>Full sales history</li>
               <li>Unlimited tables, split and transfer checks</li>
               <li>CSV and Excel import and export any time</li>
+              <li>Sync up to 3 businesses, each with 5 iPads and 15 staff</li>
             </ul>
             <a class="btn btn-primary" href="#top">After launch</a>
           </div>
@@ -347,8 +357,9 @@
               <li>Cost per item and gross margin</li>
               <li>Total stock value</li>
               <li>Supplier names and contacts</li>
-              <li>Delivery app commission, payout, and profit <span class="tag">Next update</span></li>
+              <li>Delivery app commission, payout, and profit</li>
               <li>Request a feature from the team</li>
+              <li>Sync up to 50 businesses, each with 25 iPads and 200 staff</li>
             </ul>
             <a class="btn btn-ghost" href="#top">After launch</a>
           </div>
@@ -387,7 +398,7 @@
         <div class="faq">
           <details>
             <summary>Do I need an internet connection?</summary>
-            <p>No. Selling, printing, and reports all work offline. You only need the internet to buy, restore, or manage a Grow or Prime plan.</p>
+            <p>Only once, to sign up with your email. After that, selling, printing, and reports work offline. You also need the internet to buy, restore, or manage a Grow or Prime plan, and a paid plan checks in with the App Store at least once every 30 days.</p>
           </details>
           <details>
             <summary>Which receipt printers work?</summary>
@@ -407,11 +418,11 @@
           </details>
           <details>
             <summary>Does SWIIP work out senior citizen and PWD discounts?</summary>
-            <p>Yes. Tap Add Discount at checkout and choose Senior Citizen, PWD, Solo Parent, National Athlete or Coach, or Medal of Valor. SWIIP works out the discount on the holder's share of the order or on their own items, removes the 12% VAT first for VAT-registered shops, and prints the holder's name and ID number on the order slip so you can copy them onto your BIR-registered invoice. Store discounts work the same way and need the Manager PIN if you set one. Checking that the customer qualifies is up to you. Discounts arrive in the next update.</p>
+            <p>Yes. Tap Add Discount at checkout and choose Senior Citizen, PWD, Solo Parent, National Athlete or Coach, or Medal of Valor. SWIIP works out the discount on the holder's share of the order or on their own items, removes the 12% VAT first for VAT-registered shops, and prints the holder's name and ID number on the order slip so you can copy them onto your BIR-registered invoice. Store discounts work the same way and need the Manager PIN if you set one. Checking that the customer qualifies is up to you.</p>
           </details>
           <details>
             <summary>Can I use SWIIP for GrabFood and foodpanda orders?</summary>
-            <p>Yes. Pick GrabFood or foodpanda above the cart and every item switches to that app's price, from your own markup or from prices you set. If you already sell on the apps, import your GrabMerchant menu export or type in your foodpanda prices, and SWIIP works out the markup you use. Each order records the app's order number and what the app owes you, and Closeout shows sales by channel. Prime adds the commission, estimated payout, and profit. SWIIP does not connect to the apps; you ring up each order from the app's tablet. SWIIP is not affiliated with Grab or foodpanda. Delivery app channels arrive in the next update.</p>
+            <p>Yes. Pick GrabFood or foodpanda above the cart and every item switches to that app's price, from your own markup or from prices you set. If you already sell on the apps, import your GrabMerchant menu export or type in your foodpanda prices, and SWIIP works out the markup you use. Each order records the app's order number and what the app owes you, and Closeout shows sales by channel. Prime adds the commission, estimated payout, and profit. SWIIP does not connect to the apps; you ring up each order from the app's tablet. SWIIP is not affiliated with Grab or foodpanda.</p>
           </details>
           <details>
             <summary>Can I bring my existing menu or product list?</summary>
@@ -419,7 +430,7 @@
           </details>
           <details>
             <summary>Can I use more than one device?</summary>
-            <p>Not yet. Each iPad or iPhone keeps its own items and sales today.</p>
+            <p>Each iPad or iPhone sells with its own items and sales. On every plan, a second iPad or iPhone can be a customer display that shows the order and the change, over your Wi-Fi with no internet needed. Syncing several selling iPads comes with Grow and Prime.</p>
           </details>
           <details>
             <summary>How does the free trial work?</summary>
@@ -438,7 +449,7 @@
       <div class="wrap">
         <div class="box">
           <h2>Ready when your doors open</h2>
-          <p>SWIIP POS is on the <a href="https://apps.apple.com/app/id6846640214">App Store</a> for iPad and iPhone. Start free, with no account and no card.</p>
+          <p>SWIIP POS is on the <a href="https://apps.apple.com/app/id6846640214">App Store</a> for iPad and iPhone. Start free with your email, no card needed.</p>
           <a class="btn btn-ghost" href="#pricing">Compare plans</a>
         </div>
       </div>
