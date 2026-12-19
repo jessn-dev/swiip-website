@@ -353,3 +353,9 @@ table.compare .group-row th { background: var(--canvas); font-size: 0.8rem; text
   table.compare td.yes { color: #63D394; }
   .help-nav a[aria-current="page"] { color: #fff; }
 }
+
+/* Help → Features: the full feature list */
+.feature-list { margin: 0 0 28px; }
+.feature-list dt { font-weight: 800; margin-top: 16px; }
+.feature-list dd { margin: 4px 0 0; color: var(--muted); }
+.feature-list .ftag { display: inline-block; font-size: 0.75rem; font-weight: 700; color: var(--brand-dark); background: var(--brand-soft); padding: 2px 9px; border-radius: 999px; margin-left: 4px; vertical-align: 1px; }
