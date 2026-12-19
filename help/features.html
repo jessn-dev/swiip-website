@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Features · SWIIP Help</title>
-  <meta name="description" content="Every feature, plan by plan. SWIIP is a point of sale for iPad and iPhone." />
+  <title>Compare plans and features · SWIIP Help</title>
+  <meta name="description" content="Compare SWIIP plans: every feature in Free, Grow, and Prime, side by side. SWIIP is a point of sale for iPad and iPhone." />
   <link rel="icon" href="../assets/swiip-mark.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="../assets/app-icon.png" />
   <meta name="theme-color" content="#5B4CE6" />
@@ -44,86 +44,99 @@
     <div class="help-hero">
       <div class="wrap">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">SWIIP</a> / <a href="first-steps.html">Help</a> / <span aria-current="page">Features</span></nav>
-        <h1>Features</h1>
-        <p class="lede">What each plan includes, side by side.</p>
+        <div class="pricing-head">
+          <div>
+            <h1 id="compare">Compare plans</h1>
+            <p class="lede">Every feature in every plan, side by side. Every plan works offline after a one-time email sign-up.</p>
+          </div>
+          <div class="billing-row"><span class="save">2 months free on yearly</span>
+          <div class="billing" role="group" aria-label="Billing period">
+            <button type="button" data-billing="yearly" aria-pressed="true">Yearly</button>
+            <button type="button" data-billing="monthly" aria-pressed="false">Monthly</button>
+          </div>
+        </div>
+        </div>
       </div>
     </div>
-    <div class="wrap help-layout">
-      <nav class="help-nav" aria-label="Help topics">
-        <p>Help</p>
-        <ul>
-          <li><a href="first-steps.html">First Steps</a></li>
-          <li><a href="hardware.html">Compatible Hardware</a></li>
-          <li><a href="free.html">Free</a></li>
-          <li><a href="grow.html">Grow</a></li>
-          <li><a href="prime.html">Prime</a></li>
-          <li><a href="features.html" aria-current="page">Features</a></li>
-          <li><a href="worth-it.html">Is it worth it?</a></li>
-        </ul>
-      </nav>
-      <article class="article">
-        <h2 id="compare">Compare plans</h2>
-        <p>Every plan works offline. You sign up once with your email, on every plan, and Free keeps your shop's data on your device.</p>
-        <div class="table-scroll"><table class="compare">
-          <thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Grow</th><th scope="col">Prime</th></tr></thead>
+    <div class="wrap">
+        <div class="table-scroll ptable-wrap"><table class="ptable">
+          <caption class="skip">Features in each plan</caption>
+          <thead><tr><td></td><th scope="col"><div class="pcard"><span class="pname">Free</span><div class="price">₱0</div><a class="btn btn-small btn-primary" href="https://apps.apple.com/app/id6846640214">Download free</a></div></th><th scope="col"><div class="pcard featured"><span class="pname">Grow</span><div class="price" data-monthly="₱399" data-yearly="₱3,990"><span class="amt">₱3,990</span> <small class="unit" data-monthly="/ month" data-yearly="/ year">/ year</small></div><span class="btn btn-small btn-ghost is-soon" aria-disabled="true">Coming soon</span></div></th><th scope="col"><div class="pcard"><span class="pname">Prime</span><div class="price" data-monthly="₱799" data-yearly="₱7,990"><span class="amt">₱7,990</span> <small class="unit" data-monthly="/ month" data-yearly="/ year">/ year</small></div><span class="btn btn-small btn-ghost is-soon" aria-disabled="true">Coming soon</span></div></th></tr></thead>
           <tbody>
-            <tr><th scope="row">Price</th><td>₱0</td><td>₱399 / month<br />₱3,990 / year</td><td>₱799 / month<br />₱7,990 / year</td></tr>
-            <tr class="group-row"><th scope="rowgroup" colspan="4">Selling</th></tr>
-            <tr><th scope="row">Business-type tabs, Light and Dark mode</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Items with photos, options, and notes</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Dine In, Take Away, Delivery</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Cash, card, e-wallet, and bank transfer records, with reference numbers and your shop QR, and split payments</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Tax and delivery fee</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Store, senior citizen, PWD, and other statutory discounts</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Non-VAT or VAT-registered pricing, with VAT-exempt and zero-rated items</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">GrabFood, foodpanda, and delivery channels with their own prices</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Change an item&#39;s price at checkout (Manager PIN)</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Barcode entry and sold-by-weight items</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Tables</th><td>Up to 10</td><td>No limit</td><td>No limit</td></tr>
-            <tr><th scope="row">Checks, tabs, kitchen and bar tickets</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Pre-orders with a pickup date</th><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Split and transfer checks, seat ordering</th><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Kitchen display (live kitchen and bar screen)</th><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Tips, comps, and shift reports</th><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Customer display: a second iPad or iPhone, a monitor, or Flip to Customer</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Loyalty points and receipt email on the customer display</th><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr class="group-row"><th scope="rowgroup" colspan="4">Receipts and printing</th></tr>
-            <tr><th scope="row">Logo on receipts</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Bluetooth LE, Wi-Fi, and AirPrint printing</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Cash drawer through the printer</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr class="group-row"><th scope="rowgroup" colspan="4">Customers</th></tr>
-            <tr><th scope="row">Customer records and loyalty points</th><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Store credit, and paying with it at checkout</th><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Member codes and tax-exempt IDs (retail)</th><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr class="group-row"><th scope="rowgroup" colspan="4">Stock</th></tr>
-            <tr><th scope="row">Stock deducted on each sale</th><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Adjustments with reasons</th><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Low-stock warnings</th><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Returns and exchanges</th><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Cost per item and gross margin</th><td class="no">—<span class="skip"> Not included</span></td><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Total stock value</th><td class="no">—<span class="skip"> Not included</span></td><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Suppliers</th><td class="no">—<span class="skip"> Not included</span></td><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Delivery app commission, payout, and profit</th><td class="no">—<span class="skip"> Not included</span></td><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr class="group-row"><th scope="rowgroup" colspan="4">Records</th></tr>
-            <tr><th scope="row">Sales history</th><td>7 days</td><td>All</td><td>All</td></tr>
-            <tr><th scope="row">Drawer closeout and refund log</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">CSV backup and restore</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Spreadsheet import</th><td>Once, at setup</td><td>Any time</td><td>Any time</td></tr>
-            <tr><th scope="row">Spreadsheet export</th><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Manager PIN</th><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
-            <tr><th scope="row">Request a feature</th><td class="no">—<span class="skip"> Not included</span></td><td class="no">—<span class="skip"> Not included</span></td><td class="yes">✓<span class="skip"> Included</span></td></tr>
+            <tr class="group-row"><th scope="rowgroup" colspan="4"><span>Point of Sale</span></th></tr>
+            <tr><th scope="row">Six business types, each with its own tabs</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Items with photos, variants, and notes</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Dine in, take away, and delivery</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Store, Senior Citizen, PWD, and other required discounts</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Non-VAT or VAT-registered pricing, with VAT-exempt and zero-rated items</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">GrabFood, foodpanda, and your own delivery, each with its own prices</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Change an item's price at checkout (Manager PIN)</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Barcode entry and items sold by weight</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Order slips with your logo, on Bluetooth LE, Wi-Fi, or AirPrint printers</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Customer display: a second iPad or iPhone, a TV, or Flip to Customer <span class="tag">Next update</span></th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Light and Dark mode <span class="tag">Next update</span></th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Returns and exchanges</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Pre-orders with a pickup date</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr class="group-row"><th scope="rowgroup" colspan="4"><span>Inventory Management</span></th></tr>
+            <tr><th scope="row">Item import from a spreadsheet or menu photos</th><td class="val">Once, at setup</td><td class="val strong">Any time</td><td class="val strong">Any time</td></tr>
+            <tr><th scope="row">Stock deducted on each sale</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Adjustments with reasons, and stock history</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Low-stock warnings</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Cost per item and gross margin</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Total stock value</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Suppliers</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr class="group-row"><th scope="rowgroup" colspan="4"><span>Employee Management</span></th></tr>
+            <tr><th scope="row">Manager PIN for voids, price changes, and backups</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Staff accounts <span class="tag">Next update</span></th><td class="val">1</td><td class="val strong">15 per business</td><td class="val strong">200 per business</td></tr>
+            <tr><th scope="row">Switch person with a PIN, and auto-lock <span class="tag">Next update</span></th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Custom roles <span class="tag">Next update</span></th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Sales by iPad and by staff <span class="tag">Next update</span></th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr class="group-row"><th scope="rowgroup" colspan="4"><span>Sales Analytics</span></th></tr>
+            <tr><th scope="row">Sales reports, best sellers, and payment split</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Sales history</th><td class="val">7 days</td><td class="val strong">All</td><td class="val strong">All</td></tr>
+            <tr><th scope="row">Drawer closeout, and refund and void log</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">What GrabFood and foodpanda owe you</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Delivery app commission, payout, and profit</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Tips, comps, and shift reports</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Expenses and cash flow <span class="tag">Next update</span></th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Spreadsheet export</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr class="group-row"><th scope="rowgroup" colspan="4"><span>Loyalty Program</span></th></tr>
+            <tr><th scope="row">Customer records, member codes, and notes</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Loyalty points</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Store credit</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Pay with store credit at checkout <span class="tag">Next update</span></th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Points and receipt email on the customer display <span class="tag">Next update</span></th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr class="group-row"><th scope="rowgroup" colspan="4"><span>Restaurant &amp; Bar Features</span></th></tr>
+            <tr><th scope="row">Tables</th><td class="val">Up to 10</td><td class="val strong">No limit</td><td class="val strong">No limit</td></tr>
+            <tr><th scope="row">Open checks, bar tabs, and kitchen and bar tickets</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Split and transfer checks, seat ordering</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Kitchen display (live kitchen and bar screen)</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr class="group-row"><th scope="rowgroup" colspan="4"><span>Payments</span></th></tr>
+            <tr><th scope="row">Cash, card, GCash, Maya, QR Ph, and bank transfer records</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Show your shop's own payment QR code</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Cash drawer through the printer</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Split one bill up to four ways <span class="tag">Next update</span></th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr class="group-row"><th scope="rowgroup" colspan="4"><span>Shop and data</span></th></tr>
+            <tr><th scope="row">CSV backup and restore, with an optional password</th><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Sync between iPads <span class="tag">Next update</span></th><td><span class="no" role="img" aria-label="Not included">–</span></td><td class="val strong">3 businesses, 5 iPads each</td><td class="val strong">50 businesses, 25 iPads each</td></tr>
+            <tr><th scope="row">Request a feature from the team</th><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="no" role="img" aria-label="Not included">–</span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
           </tbody>
         </table></div>
+        <p class="pricing-note">Prices in Philippine pesos. Grow and Prime are coming soon. Features marked Next update are finished and being tested; they reach the App Store in the next update. Free keeps your shop's data on your device; Grow and Prime sync it between iPads.</p>
+      </div>
 
-        <h2 id="free">Free: sell from day one</h2>
-        <p>Free covers everything you need at the counter: your business type's tabs, receipts with your logo, printing, and a week of sales history. <a href="free.html">Read about Free</a>.</p>
+    <section class="rule plan-links">
+      <div class="wrap">
+        <div class="help-grid">
+          <a class="help-card" href="free.html"><h3>Free: sell from day one</h3><p>Your business type's tabs, order slips with your logo, printing, and a week of sales history.</p><span class="go" aria-hidden="true">Read about Free →</span></a>
+          <a class="help-card" href="grow.html"><h3>Grow: know your customers and stock</h3><p>Customers, loyalty, store credit, stock, returns, full history, and spreadsheets any time.</p><span class="go" aria-hidden="true">Read about Grow →</span></a>
+          <a class="help-card" href="prime.html"><h3>Prime: know your margins</h3><p>Cost and margin on each item, stock value, suppliers, and delivery app profit.</p><span class="go" aria-hidden="true">Read about Prime →</span></a>
+        </div>
+      </div>
+    </section>
 
-        <h2 id="grow">Grow: know your customers and stock</h2>
-        <p>Grow adds customer records with loyalty points and store credit, stock that goes down with each sale, returns, full history, and spreadsheet import and export at any time. Restaurants and bars get split checks, a live ticket screen, and tips. <a href="grow.html">Read about Grow</a>.</p>
-
-        <h2 id="prime">Prime: know your margins</h2>
-        <p>Prime adds the cost of each item and the margin you make on it, the value of your stock, and supplier contacts, plus a direct line for feature requests. <a href="prime.html">Read about Prime</a>.</p>
-
+    <div class="wrap">
+      <article class="article all-features">
         <h2 id="all-features">Every feature</h2>
         <p>Each feature says which plans have it and when: <strong>Available now</strong> is in the App Store today, <strong>Next update</strong> is finished and being tested, and <strong>On the roadmap</strong> is planned, with no date yet. Grow and Prime go on sale after launch. Free keeps its data on your device; use CSV backups to keep a copy.</p>
         <h2 id="point-of-sale">Point of Sale</h2>
@@ -307,15 +320,17 @@
 
   <footer>
     <div class="wrap">
-      <picture><source srcset="../assets/swiip-logo-dark.svg" media="(prefers-color-scheme: dark)" /><img src="../assets/swiip-logo.svg" alt="Swiip" width="90" height="28" /></picture>
-      <nav aria-label="Footer">
-        <a href="../privacy.html">Privacy Policy</a>
-        <a href="../index.html#pricing">Pricing</a>
-        <a href="../help/first-steps.html">Help</a>
-        <a href="../index.html#faq">FAQ</a>
+      <div>
+        <picture><source srcset="../assets/swiip-logo-dark.svg" media="(prefers-color-scheme: dark)" /><img src="../assets/swiip-logo.svg" alt="Swiip" width="90" height="28" /></picture>
+        <p style="margin:14px 0 0;max-width:22em">Point of sale for iPad and iPhone, for shops in the Philippines.</p>
+      </div>
+      <nav class="cols" aria-label="Footer">
+        <div><h3>Product</h3><ul><li><a href="../index.html#businesses">Businesses</a></li><li><a href="../index.html#features">Features</a></li><li><a href="../index.html#pricing">Pricing</a></li><li><a href="../index.html#faq">FAQ</a></li></ul></div>
+        <div><h3>Plans</h3><ul><li><a href="free.html">Free</a></li><li><a href="grow.html">Grow</a></li><li><a href="prime.html">Prime</a></li><li><a href="features.html">Compare features</a></li></ul></div>
+        <div><h3>Help</h3><ul><li><a href="first-steps.html">First Steps</a></li><li><a href="hardware.html">Compatible Hardware</a></li><li><a href="worth-it.html">Is it worth it?</a></li></ul></div>
+        <div><h3>Legal</h3><ul><li><a href="../privacy.html">Privacy Policy</a></li><li><a href="../terms.html">Terms of Service</a></li></ul></div>
       </nav>
-      <span>© 2026 Jessn Dev</span>
-      <p class="legal">SWIIP is not yet accredited by the Bureau of Internal Revenue (BIR). Its printouts are order slips and sales records, not BIR sales invoices or official receipts. Businesses registered with the BIR must keep issuing their BIR-registered invoices.</p>
+      <p class="legal">© 2026 Jessn Dev. SWIIP is not yet accredited by the Bureau of Internal Revenue (BIR). Its printouts are order slips and sales records, not BIR sales invoices or official receipts. Businesses registered with the BIR must keep issuing their BIR-registered invoices.</p>
     </div>
   </footer>
 

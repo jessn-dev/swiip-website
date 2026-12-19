@@ -41,3 +41,27 @@
     });
   });
 })();
+
+// Header: a bottom border once the page scrolls.
+(function () {
+  var header = document.querySelector('header.site');
+  if (!header) return;
+  function update() { header.classList.toggle('scrolled', window.scrollY > 8); }
+  update();
+  window.addEventListener('scroll', update, { passive: true });
+})();
+
+// Pricing: monthly or yearly prices (home page and Compare plans).
+(function () {
+  var buttons = document.querySelectorAll('[data-billing]');
+  if (!buttons.length) return;
+  function apply(mode) {
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.billing === mode ? 'true' : 'false'); });
+    document.querySelectorAll('.price[data-monthly]').forEach(function (p) {
+      p.querySelector('.amt').textContent = p.dataset[mode];
+      var unit = p.querySelector('.unit'); unit.textContent = unit.dataset[mode];
+    });
+    document.querySelectorAll('.per[data-monthly]').forEach(function (p) { p.textContent = p.dataset[mode] || 'Billed every month'; });
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { apply(b.dataset.billing); }); });
+})();
