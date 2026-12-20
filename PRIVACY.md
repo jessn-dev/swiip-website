@@ -21,7 +21,7 @@ title: Privacy Policy — SWIIP
 - **Staff accounts (Grow and Prime only):** The name, username, role, and permissions you give each person. A staff password is turned into a one-way hash on the device; the password itself is never sent. Staff have no email address in SWIIP and get no messages from us.
 - **No tracking or analytics:** SWIIP does not collect usage analytics, crash telemetry, advertising identifiers, or location data, and contains no advertising or tracking SDKs.
 - **Where it is stored:** SWIIP's servers are Google Firebase (Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, and App Check), in Google's Singapore region (`asia-southeast1`). Google processes this data for SWIIP under its Firebase terms. App Check uses Apple's App Attest to confirm requests come from the real app.
-- **Deleting your data:** In **Settings → SWIIP Account & Sync → Delete Account**, you can delete your account, every business on it, its staff accounts, and everything synced to the servers. Data on your devices stays until you delete the app. If a paid plan ends, synced data is deleted 365 days after the plan ends, and your account returns to Free.
+- **Deleting your data:** In **Settings → SWIIP Account & Sync → Delete Account**, you can delete your account, every business on it, its staff accounts, and everything synced to the servers. The device you delete from is erased too and starts again from setup. Other devices keep their own copy until you delete the app from them. An account whose email was never confirmed can be deleted from the **Confirm your email** screen. If a paid plan ends, synced data is deleted 365 days after the plan ends, and your account returns to Free.
 
 ## Local On-Device Storage
 
