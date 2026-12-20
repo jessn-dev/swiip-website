@@ -4,14 +4,14 @@ title: Privacy Policy — SWIIP
 
 # Privacy Policy — SWIIP
 
-**Effective Date:** December 17, 2026  
+**Effective Date:** December 19, 2026  
 **Developer:** Jessn Dev
 
 ---
 
 ## Overview
 
-**SWIIP** is an offline-first Point of Sale application for iPad and iPhone (iPadOS and iOS 17 or later). On every plan, the shop owner signs in with an email account. On **Free**, the shop's sales, menu, and customers stay on the device. On **Grow** and **Prime**, the shop's records are also kept on SWIIP's servers so several devices can share them. We do not sell or share your data, and we do not track you.
+**SWIIP** is an offline-first Point of Sale application for iPad and iPhone (iPadOS and iOS 17 or later). On every plan, the shop owner signs in with an email account. On **Free**, the shop's sales, menu, and customers stay on the device. When the cash drawer is closed, Free sends only that day's sales total and number of sales to your account, so you can see it on the owner page from another device. No items, receipts, customers, or staff are sent. On **Grow** and **Prime**, the shop's records are also kept on SWIIP's servers so several devices can share them. We do not sell or share your data, and we do not track you.
 
 ## Data Collection
 
@@ -25,7 +25,7 @@ title: Privacy Policy — SWIIP
 
 ## Local On-Device Storage
 
-On every plan, all application data—including menu items, prices, optional menu item photos, your business logo, store details, sales receipts (including the name and ID number of a senior citizen, PWD, or other discount holder, and delivery app order numbers), settings, and the records kept by your business-type tabs (tables, open checks and tabs, kitchen and bar tickets, pickups, customer names, phone numbers, email addresses, loyalty points and store credit, stock counts, cash drawer counts, and returns)—is stored on your device using Apple's local **SwiftData** storage. On Free, it never leaves the device. On Grow and Prime with sync turned on, a copy is kept on SWIIP's servers as described above.
+On every plan, all application data—including menu items, prices, optional menu item photos, your business logo, store details, sales receipts (including the name and ID number of a senior citizen, PWD, or other discount holder, and delivery app order numbers), settings, and the records kept by your business-type tabs (tables, open checks and tabs, kitchen and bar tickets, pickups, customer names, phone numbers, email addresses, loyalty points and store credit, stock counts, cash drawer counts, and returns)—is stored on your device using Apple's local **SwiftData** storage. On Free, it never leaves the device, except each closed day's sales total and number of sales. On Grow and Prime with sync turned on, a copy is kept on SWIIP's servers as described above.
 
 - **Menu Photos and Spreadsheets:** If you import items from a spreadsheet or a photo of a menu, the file is read on the device. Menu photos are read with Apple's on-device text recognition; nothing is uploaded.
 - **Subscriptions:** Grow and Prime are bought through Apple's App Store. Apple handles payment; SWIIP never sees your card or Apple Account details. The app sends Apple's signed record of the purchase to SWIIP's servers to link the plan to your account.
