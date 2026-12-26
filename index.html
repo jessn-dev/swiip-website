@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https://asia-southeast1-swiip-prod-c6e1d.cloudfunctions.net; object-src 'none'; base-uri 'self'; form-action 'self'" />
   <title>SWIIP — Point of sale for iPad and iPhone: restaurants, cafés, groceries, bars, and shops</title>
   <meta name="description" content="SWIIP turns an iPad or iPhone into a point of sale shaped for your business: restaurant, café and bakery, grocery, bar, retail, or clothing shop. Free works offline after a one-time email sign-up. Grow and Prime add stock, customers, and full history." />
   <link rel="icon" href="assets/swiip-mark.svg" type="image/svg+xml" />
@@ -374,7 +375,19 @@
             <p class="for">For shops that want to know their customers and stock.</p>
             <div class="price" data-monthly="₱399" data-yearly="₱3,990"><span class="amt">₱3,990</span> <small class="unit" data-monthly="/ month" data-yearly="/ year">/ year</small></div>
             <div class="per" data-monthly="" data-yearly="About ₱333 a month">About ₱333 a month</div>
-            <span class="btn btn-ghost is-soon" aria-disabled="true">Coming soon</span>
+            <div class="early-access" data-early-access="grow">
+              <button type="button" class="btn btn-primary early-trigger" aria-expanded="false">Join Early Access</button>
+              <form class="early-form" hidden novalidate>
+                <label class="sr-only" for="early-email-grow">Work email for Grow early access</label>
+                <div class="early-row">
+                  <input id="early-email-grow" type="email" name="email" autocomplete="email" placeholder="you@yourshop.com" required />
+                  <button type="submit" class="btn btn-primary btn-small">Notify Me</button>
+                </div>
+                <input class="early-hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
+                <p class="early-hint">Coming soon. We'll email you once Grow opens.</p>
+                <p class="early-msg" role="status" aria-live="polite" hidden></p>
+              </form>
+            </div>
             <p class="incl">All Free features, plus:</p>
             <ul class="checks">
               <li>Customers, loyalty, and store credit</li>
@@ -391,7 +404,19 @@
             <p class="for">For owners who watch costs and margins.</p>
             <div class="price" data-monthly="₱799" data-yearly="₱7,990"><span class="amt">₱7,990</span> <small class="unit" data-monthly="/ month" data-yearly="/ year">/ year</small></div>
             <div class="per" data-monthly="" data-yearly="About ₱666 a month">About ₱666 a month</div>
-            <span class="btn btn-ghost is-soon" aria-disabled="true">Coming soon</span>
+            <div class="early-access" data-early-access="prime">
+              <button type="button" class="btn btn-ghost early-trigger" aria-expanded="false">Join Early Access</button>
+              <form class="early-form" hidden novalidate>
+                <label class="sr-only" for="early-email-prime">Work email for Prime early access</label>
+                <div class="early-row">
+                  <input id="early-email-prime" type="email" name="email" autocomplete="email" placeholder="you@yourshop.com" required />
+                  <button type="submit" class="btn btn-primary btn-small">Notify Me</button>
+                </div>
+                <input class="early-hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
+                <p class="early-hint">Coming soon. We'll email you once Prime opens.</p>
+                <p class="early-msg" role="status" aria-live="polite" hidden></p>
+              </form>
+            </div>
             <p class="incl">All Grow features, plus:</p>
             <ul class="checks">
               <li>Cost per item and gross margin</li>
@@ -414,7 +439,7 @@
           <span class="eyebrow">Questions</span>
           <h2>Need help?</h2>
           <div class="contact">
-            <a href="mailto:jessengolab.dev@gmail.com"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></span><span><strong>jessengolab.dev@gmail.com</strong><small>Support email</small></span></a>
+            <a href="mailto:support@swiipapp.com"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></span><span><strong>support@swiipapp.com</strong><small>Support email</small></span></a>
             <a href="help/first-steps.html"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg></span><span><strong>Help guides</strong><small>Setup, hardware, and plans</small></span></a>
           </div>
         </div>
@@ -534,28 +559,5 @@
   </footer>
 
   <script src="assets/site.js"></script>
-  <script>
-    // Business-type tabs (arrow keys move between tabs).
-    (function () {
-      var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
-      function select(tab) {
-        tabs.forEach(function (t) {
-          var on = t === tab;
-          t.setAttribute('aria-selected', on ? 'true' : 'false');
-          t.tabIndex = on ? 0 : -1;
-          document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
-        });
-      }
-      tabs.forEach(function (tab, i) {
-        tab.addEventListener('click', function () { select(tab); });
-        tab.addEventListener('keydown', function (e) {
-          var next = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : null;
-          if (next === null) return;
-          var t = tabs[(next + tabs.length) % tabs.length];
-          select(t); t.focus(); e.preventDefault();
-        });
-      });
-    })();
-  </script>
 </body>
 </html>

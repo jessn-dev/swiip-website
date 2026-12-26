@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https://asia-southeast1-swiip-prod-c6e1d.cloudfunctions.net; object-src 'none'; base-uri 'self'; form-action 'self'" />
   <title>Grow · SWIIP Help</title>
   <meta name="description" content="Customers, stock, returns, and full history. SWIIP is a point of sale for iPad and iPhone." />
   <link rel="icon" href="../assets/swiip-mark.svg" type="image/svg+xml" />
@@ -66,7 +67,7 @@
         <div class="plan-strip">
           <div><div class="price">₱399 <small>/ month</small></div><div class="per" style="margin:4px 0 0">or ₱3,990 a year (about ₱333 a month)</div></div>
           <p class="meta">14-day free trial for new subscribers. Billed through your Apple Account.</p>
-          <span class="btn btn-store btn-small">Coming soon in the app</span>
+          <a class="btn btn-primary btn-small" href="../index.html?plan=grow#pricing">Join Early Access</a>
         </div>
         <p>Grow is for businesses that want to know their customers, keep stock in check, and look back further than a week. It includes everything in <a href="free.html">Free</a>.</p>
 
@@ -116,7 +117,7 @@
           </details>
           <details>
             <summary>What if a device is lost or stolen?</summary>
-            <p>On the Owner Page, remove the device and choose Erase Lost Device. It stops syncing at once, and the next time it goes online it erases only the SWIIP data saved on that device and signs out. Your business, its synced sales, and your other devices aren't touched.</p>
+            <p>On the Owner Dashboard, remove the device and choose Erase Lost Device. It stops syncing at once, and the next time it goes online it erases only the SWIIP data saved on that device and signs out. Your business, its synced sales, and your other devices aren't touched.</p>
           </details>
           <details>
             <summary>Can I switch to Prime later?</summary>

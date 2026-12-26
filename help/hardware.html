@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https://asia-southeast1-swiip-prod-c6e1d.cloudfunctions.net; object-src 'none'; base-uri 'self'; form-action 'self'" />
   <title>Compatible Hardware · SWIIP Help</title>
   <meta name="description" content="Affordable iPads, iPhones, thermal receipt printers, cash drawers, and barcode scanners available in the Philippines that work with SWIIP." />
   <link rel="icon" href="../assets/swiip-mark.svg" type="image/svg+xml" />
@@ -70,7 +71,7 @@
           <thead><tr><th scope="col">Hardware</th><th scope="col">Works with SWIIP</th><th scope="col">Does not work</th></tr></thead>
           <tbody>
             <tr><th scope="row">Receipt printer</th><td>ESC/POS thermal printers, 58 mm or 80 mm, over <strong>Bluetooth Low Energy</strong> or <strong>Wi-Fi / Ethernet (LAN, port 9100)</strong>. Any <strong>AirPrint</strong> printer, for a PDF-style receipt.</td><td>USB-only printers. Classic Bluetooth (SPP) printers. Epson and Star printers connected over Bluetooth, because those pair with the iPad as Apple-certified (MFi) accessories, which SWIIP does not use. Connect these over Wi-Fi or Ethernet instead.</td></tr>
-            <tr><th scope="row">Barcode scanner</th><td>Scanners in <strong>keyboard (HID) mode</strong>: Bluetooth, or USB on an iPad with a USB-C port. Tap the <strong>Scan or type barcode</strong> field in Retail Checkout, then scan.</td><td>Scanners that need their own app or SDK. On a Lightning iPad or iPhone, a USB scanner needs Apple's Lightning to USB Camera Adapter. Scanning with the device camera is planned, not available yet.</td></tr>
+            <tr><th scope="row">Barcode scanner</th><td><strong>Built-in iPad / iPhone camera</strong> (tap the camera icon in Checkout, Stock Details, or Customers to scan EAN-13, EAN-8, UPC-E, Code 128, Code 39, QR, and in-store scale barcodes with prefixes 20&ndash;29), plus external scanners in <strong>keyboard (HID) mode</strong> over Bluetooth or USB-C: tap <strong>Scan or type barcode</strong> and scan (scanner sends digits + Enter).</td><td>Scanners that require a proprietary SDK or companion app. On a Lightning iPad or iPhone, a wired USB scanner needs Apple's Lightning to USB Camera Adapter.</td></tr>
             <tr><th scope="row">Cash drawer</th><td>RJ11 (printer-driven) drawers plugged into the drawer (DK) port of a desktop ESC/POS printer, connected over Bluetooth LE or Wi-Fi/LAN.</td><td>Drawers opened over AirPrint. USB drawers. Drawers on pocket printers, which have no drawer port.</td></tr>
           </tbody>
         </table></div>
